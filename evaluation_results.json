@@ -1,0 +1,17 @@
+{
+  "episodes_detected": "3/3",
+  "detection_delay_min": [
+    40,
+    30,
+    170
+  ],
+  "records": 2016,
+  "fault_records": 180,
+  "alarms": 133,
+  "tp": 125,
+  "fp": 8,
+  "fn": 55,
+  "precision": 0.94,
+  "recall": 0.694,
+  "f1": 0.799
+}
